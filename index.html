@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Fizza's Dashboard</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <!--=================================
+                LOADER
+    =================================-->
+
+    <div class="loader-wrapper">
+
+        <div class="loader"></div>
+
+        <h2>Loading Fizza's Dashboard...</h2>
+
+    </div>
+
+
+    <!--=================================
+            MAIN CONTAINER
+    =================================-->
+
+    <div class="container">
+
+
+        <!--=================================
+                SIDEBAR
+        =================================-->
+
+        <aside class="sidebar">
+
+
+            <!-- Logo -->
+
+            <div class="logo">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                <h2>
+
+                    Fizza<span></span></br>Dashboard</span>
+
+                </h2>
+
+            </div>
+
+
+            <!-- Navigation -->
+
+            <nav>
+
+                <a href="#" class="active">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    <span>Dashboard</span>
+
+                </a>
+
+                <a href="#">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    <span>Customers</span>
+
+                </a>
+
+                <a href="#">
+
+                    <i class="fa-solid fa-box"></i>
+
+                    <span>Products</span>
+
+                </a>
+
+                <a href="#">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    <span>Orders</span>
+
+                </a>
+
+                <a href="#">
+
+                    <i class="fa-solid fa-chart-column"></i>
+
+                    <span>Analytics</span>
+
+                </a>
+
+                <a href="#">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <span>Messages</span>
+
+                    <small class="badge">
+
+                        12
+
+                    </small>
+
+                </a>
+
+                <a href="#">
+
+                    <i class="fa-solid fa-file-lines"></i>
+
+                    <span>Reports</span>
+
+                </a>
+
+                <a href="#">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    <span>Settings</span>
+
+                </a>
+
+                <a href="#">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    <span>Add Product</span>
+
+                </a>
+
+                <a href="#">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>Logout</span>
+
+                </a>
+
+            </nav>
+
+        </aside>
+
+
+        <!--=================================
+                MAIN CONTENT
+        =================================-->
+
+        <main class="main-content">
+        <!--=================================
+            TOP NAVBAR
+==================================-->
+
+<header class="top-navbar">
+
+    <button class="menu-btn">
+
+        <i class="fa-solid fa-bars"></i>
+
+    </button>
+
+    <!-- Search -->
+
+    <div class="search-box">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input
+            type="text"
+            placeholder="Search anything...">
+
+    </div>
+
+    <!-- Right Side -->
+
+    <div class="top-right">
+
+        <!-- Theme Toggle -->
+
+        <button class="theme-toggler">
+
+            <i class="fa-solid fa-moon"></i>
+
+        </button>
+
+        <!-- Notifications -->
+
+        <div class="notification">
+
+            <i class="fa-regular fa-bell"></i>
+
+            <span>4</span>
+
+        </div>
+
+        <!-- Profile -->
+
+        <div class="profile">
+
+            <div class="profile-info">
+
+                <h4>Fizza Yousaf</h4>
+
+                <small>Frontend Developer</small>
+
+            </div>
+
+            <img src="images/Fizza profile.png"
+                 alt="Profile">
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<!--=================================
+        PAGE HEADER
+==================================-->
+
+<section class="page-header">
+
+    <div>
+
+        <h1>Dashboard</h1>
+
+        <p>
+
+            Welcome back Fizza 👋
+
+        </p>
+
+    </div>
+
+    <div class="date-box">
+
+        <input type="date">
+
+    </div>
+
+</section>
+
+
+
+<!--=================================
+        DASHBOARD CARDS
+==================================-->
+
+<section class="cards">
+
+
+
+    <!-- Card 1 -->
+
+    <div class="card">
+
+        <div class="card-icon sales">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+        </div>
+
+        <div class="card-info">
+
+            <h4>Total Sales</h4>
+
+            <h2>PKR 125,000</h2>
+
+            <small class="success">
+
+                +18% This Month
+
+            </small>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- Card 2 -->
+
+    <div class="card">
+
+        <div class="card-icon orders">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+        </div>
+
+        <div class="card-info">
+
+            <h4>Total Orders</h4>
+
+            <h2>1,248</h2>
+
+            <small class="success">
+
+                +10% This Week
+
+            </small>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- Card 3 -->
+
+    <div class="card">
+
+        <div class="card-icon customers">
+
+            <i class="fa-solid fa-users"></i>
+
+        </div>
+
+        <div class="card-info">
+
+            <h4>Customers</h4>
+
+            <h2>824</h2>
+
+            <small class="success">
+
+                +8% New Customers
+
+            </small>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- Card 4 -->
+
+    <div class="card">
+
+        <div class="card-icon revenue">
+
+            <i class="fa-solid fa-wallet"></i>
+
+        </div>
+
+        <div class="card-info">
+
+            <h4>Revenue</h4>
+
+            <h2>PKR 84,500</h2>
+
+            <small class="danger">
+
+                -3% Last Week
+
+            </small>
+
+        </div>
+
+    </div>
+
+</section>
+<!--=================================
+        RECENT ORDERS
+==================================-->
+
+<section class="recent-orders">
+
+    <div class="section-header">
+
+        <h2>Recent Orders</h2>
+
+        <a href="#">View All</a>
+
+    </div>
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Customer</th>
+                    <th>Product</th>
+                    <th>Order ID</th>
+                    <th>Payment</th>
+                    <th>Status</th>
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>Ali Khan</td>
+
+                    <td>Gaming Laptop</td>
+
+                    <td>#10245</td>
+
+                    <td>PKR 185,000</td>
+
+                    <td>
+
+                        <span class="status completed">
+
+                            Completed
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="details-btn">
+
+                            Details
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Sarah Ahmed</td>
+
+                    <td>Mechanical Keyboard</td>
+
+                    <td>#10246</td>
+
+                    <td>PKR 18,500</td>
+
+                    <td>
+
+                        <span class="status pending">
+
+                            Pending
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="details-btn">
+
+                            Details
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Zain Malik</td>
+
+                    <td>Gaming Mouse</td>
+
+                    <td>#10247</td>
+
+                    <td>PKR 9,200</td>
+
+                    <td>
+
+                        <span class="status cancelled">
+
+                            Cancelled
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="details-btn">
+
+                            Details
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Hina Noor</td>
+
+                    <td>LED Monitor</td>
+
+                    <td>#10248</td>
+
+                    <td>PKR 56,000</td>
+
+                    <td>
+
+                        <span class="status completed">
+
+                            Completed
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="details-btn">
+
+                            Details
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Ahmed Raza</td>
+
+                    <td>Smart Watch</td>
+
+                    <td>#10249</td>
+
+                    <td>PKR 28,000</td>
+
+                    <td>
+
+                        <span class="status processing">
+
+                            Processing
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="details-btn">
+
+                            Details
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Fatima Tariq</td>
+
+                    <td>Wireless Headphones</td>
+
+                    <td>#10250</td>
+
+                    <td>PKR 14,000</td>
+
+                    <td>
+
+                        <span class="status completed">
+
+                            Completed
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="details-btn">
+
+                            Details
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Usman Ali</td>
+
+                    <td>External SSD</td>
+
+                    <td>#10251</td>
+
+                    <td>PKR 24,000</td>
+
+                    <td>
+
+                        <span class="status pending">
+
+                            Pending
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="details-btn">
+
+                            Details
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Ayesha Noor</td>
+
+                    <td>Bluetooth Speaker</td>
+
+                    <td>#10252</td>
+
+                    <td>PKR 12,500</td>
+
+                    <td>
+
+                        <span class="status completed">
+
+                            Completed
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="details-btn">
+
+                            Details
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+        <!--=================================
+                RIGHT SIDEBAR
+        =================================-->
+
+        </main>
+
+        <aside class="right-sidebar">
+
+            <!--==============================
+                    RECENT UPDATES
+            ===============================-->
+
+            <section class="recent-updates">
+
+                <div class="section-header">
+
+                    <h2>Recent Updates</h2>
+
+                </div>
+
+                <div class="update">
+
+                    <img src="images/images.jpeg" alt="User">
+
+                    <div class="update-info">
+
+                        <h4>Sarah Khan</h4>
+
+                        <p>Purchased Gaming Laptop.</p>
+
+                        <small>2 Minutes Ago</small>
+
+                    </div>
+
+                </div>
+
+                <div class="update">
+
+                    <img src="images/user2.jpeg" alt="User">
+
+                    <div class="update-info">
+
+                        <h4>Ahmed Ali</h4>
+
+                        <p>Completed payment successfully.</p>
+
+                        <small>15 Minutes Ago</small>
+
+                    </div>
+
+                </div>
+
+                <div class="update">
+
+                    <img src="images/user3.jpeg" alt="User">
+
+                    <div class="update-info">
+
+                        <h4>Zara Noor</h4>
+
+                        <p>Added a new review.</p>
+
+                        <small>1 Hour Ago</small>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!--==============================
+                SALES ANALYTICS
+            ===============================-->
+
+            <section class="sales-analytics">
+
+                <div class="section-header">
+
+                    <h2>Sales Analytics</h2>
+
+                </div>
+
+                <div class="analytics-card">
+
+                    <div class="analytics-icon online">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                    </div>
+
+                    <div class="analytics-info">
+
+                        <h4>Online Orders</h4>
+
+                        <p>3,849 Orders</p>
+
+                    </div>
+
+                    <span class="success">+39%</span>
+
+                </div>
+
+                <div class="analytics-card">
+
+                    <div class="analytics-icon offline">
+
+                        <i class="fa-solid fa-store"></i>
+
+                    </div>
+
+                    <div class="analytics-info">
+
+                        <h4>Offline Orders</h4>
+
+                        <p>1,100 Orders</p>
+
+                    </div>
+
+                    <span class="danger">-17%</span>
+
+                </div>
+
+                <div class="analytics-card">
+
+                    <div class="analytics-icon customer">
+
+                        <i class="fa-solid fa-user-plus"></i>
+
+                    </div>
+
+                    <div class="analytics-info">
+
+                        <h4>New Customers</h4>
+
+                        <p>849 Today</p>
+
+                    </div>
+
+                    <span class="success">+25%</span>
+
+                </div>
+
+            </section>
+
+
+
+            <!--==============================
+                    SALES CHART
+            ===============================-->
+
+            <section class="sales-chart">
+
+                <div class="section-header">
+
+                    <h2>Sales Overview</h2>
+
+                </div>
+
+                <canvas id="salesChart"></canvas>
+
+            </section>
+
+
+
+            <!--==============================
+                    QUICK ACTIONS
+            ===============================-->
+
+            <section class="quick-actions">
+
+                <div class="section-header">
+
+                    <h2>Quick Actions</h2>
+
+                </div>
+
+                <div class="action-grid">
+
+                    <button class="action-btn">
+
+                        <i class="fa-solid fa-plus"></i>
+
+                        <span>Add Product</span>
+
+                    </button>
+
+                    <button class="action-btn">
+
+                        <i class="fa-solid fa-file-invoice"></i>
+
+                        <span>Create Invoice</span>
+
+                    </button>
+
+                    <button class="action-btn">
+
+                        <i class="fa-solid fa-users"></i>
+
+                        <span>Add Customer</span>
+
+                    </button>
+
+                    <button class="action-btn">
+
+                        <i class="fa-solid fa-download"></i>
+
+                        <span>Export Report</span>
+
+                    </button>
+
+                </div>
+
+            </section>
+
+        </aside>
+
+    </div>
+
+
+
+    <!--==============================
+                FOOTER
+    ===============================-->
+
+    <footer>
+
+        <p>
+
+            © 2026 Fizza's Dashboard |
+            Designed & Developed by
+            <strong>Fizza Yousaf</strong>
+
+        </p>
+
+    </footer>
+
+
+
+    <!--==============================
+                CHART JS
+    ===============================-->
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!--==============================
+                JAVASCRIPT
+    ===============================-->
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
